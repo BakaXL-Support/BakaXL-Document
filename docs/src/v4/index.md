@@ -4,14 +4,12 @@ outline: deep
 
 # 欢迎使用下一代 BakaXL
 
-> [!WARNING]
-目前 BakaXL 4.0 处于早期预览，大部分功能暂不可用或经常会发生变动，请勿作为主要游戏启动器
-
 你可能会想知道:
 
 <BakaFourIndexButtonList />
+  
 
-## 一些早期测试疑问
+## 常见问题
 
 ### Windows 7 用户可以运行 BakaXL 4.0 吗？
 
